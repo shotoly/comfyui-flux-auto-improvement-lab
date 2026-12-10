@@ -1,0 +1,8 @@
+# Ignore heavy generated images and local backups
+experiments/
+backups/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+Thumbs.db

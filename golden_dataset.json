@@ -1,0 +1,38 @@
+{
+  "version": "v2",
+  "description": "4 requêtes utilisateur brutes très simples (raw_user_prompt) + prompts anglais fixes (fixed_prompt_en) pour isoler le moteur en Phase 1.",
+  "items": [
+    {
+      "id": "01_femme_the_paris",
+      "category": "portrait",
+      "resolution": [896, 1152],
+      "seed": 1001,
+      "raw_user_prompt": "génère l'image d'une femme qui boit un thé en terrasse à Paris",
+      "fixed_prompt_en": "Candid medium close-up photograph of a 32-year-old woman sitting at a classic Parisian bistro terrace table, holding a white porcelain teacup of hot tea with both hands. Soft natural late-afternoon daylight, illuminating realistic skin texture, light freckles, stray hair strands, and a beige trench coat over a dark knit sweater. Woven rattan chairs, marble-top cafe table, and softly blurred Haussmannian street and pedestrians in the background. Shot on 35mm film camera, 50mm lens, f/2.0, natural muted colors, subtle film grain, unretouched documentary feel."
+    },
+    {
+      "id": "02_horloger_nuit",
+      "category": "night_indoor",
+      "resolution": [1152, 896],
+      "seed": 2002,
+      "raw_user_prompt": "un horloger dans son atelier la nuit",
+      "fixed_prompt_en": "Atmospheric medium-wide interior photograph of an elderly watchmaker working at his cluttered wooden workbench at night. Wearing a jeweler's loupe over one eye and using fine steel tweezers on a disassembled mechanical watch. Illuminated solely by a warm vintage brass desk lamp casting deep shadows across tiny gears, screwdrivers, and glass domes. Dark workshop window in the background streaked with raindrops reflecting faint streetlamps outside. Shot on full-frame camera, 35mm lens, f/2.8, rich shadow detail, warm tungsten light contrasted with cool night blues."
+    },
+    {
+      "id": "03_paysage_provence",
+      "category": "landscape",
+      "resolution": [1152, 896],
+      "seed": 3003,
+      "raw_user_prompt": "un paysage de Provence au coucher du soleil",
+      "fixed_prompt_en": "Wide landscape photograph of a rolling countryside valley in Provence at sunset. Weathered limestone stone wall and a dusty footpath lined with wild lavender bushes, olive trees, and cypresses leading toward a distant hilltop stone village. Low warm golden sunset light raking across the terrain, casting long soft shadows under a clear pastel evening sky with thin wispy clouds. Shot on 24mm wide-angle lens, f/8, crisp foreground foliage to distant hazy hills, authentic natural dynamic range, no oversaturation."
+    },
+    {
+      "id": "04_appareil_argentique",
+      "category": "product_macro",
+      "resolution": [1024, 1024],
+      "seed": 4004,
+      "raw_user_prompt": "un vieil appareil photo argentique posé sur une table",
+      "fixed_prompt_en": "Close-up still life photograph of a vintage mechanical 35mm rangefinder film camera with brushed silver metal top plate, minor brass wear along the edges, and textured black leatherette body, resting on a rough weathered oak table. Soft directional window light from the left highlighting the engraved shutter speed dial, subtle glass reflections in the lens, and fine natural wood grain. Shot on 85mm macro lens, f/4, shallow depth of field, authentic neutral tones."
+    }
+  ]
+}

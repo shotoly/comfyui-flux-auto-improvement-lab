@@ -1,0 +1,44 @@
+{
+  "version": "iter_007",
+  "notes": "Complete validated 3-stage pipeline (fused Stage 1 Router/Ratio + Pass 1 Brief JSON + Pass 2 FLUX v2) with mistral-small3.1:24b on iter_003 engine (dpmpp_2m + sgm_uniform @ 32 steps, FluxGuidance=2.0). Ready for Open WebUI Studio Image Pipe integration.",
+  "endpoints": {
+    "ollama_url": "http://100.107.117.5:11434",
+    "comfyui_url": "http://100.107.117.5:8188"
+  },
+  "llm_pipeline": {
+    "enabled": true,
+    "model": "mistral-small3.1:24b",
+    "fallback_model": "huihui_ai/qwen3-abliterated:14b",
+    "steps": 2,
+    "ask_clarification_threshold": "auto",
+    "router_prompt_file": "prompts/sys_pass1_router_brief_v1.txt",
+    "pass1_prompt_file": "prompts/sys_pass1_router_brief_v1.txt",
+    "system_prompt_file": "prompts/sys_flux_dev_v2.txt",
+    "temperature": 0.4,
+    "keep_alive": 0
+  },
+  "comfyui": {
+    "workflow_template": "workflows/flux1_dev_q6k_api.json",
+    "node_map": {
+      "unet_loader": "1",
+      "positive_prompt": "4",
+      "flux_guidance": "6",
+      "latent_image": "7",
+      "ksampler": "8",
+      "save_image": "10"
+    },
+    "overrides": {
+      "seed": 42,
+      "steps": 32,
+      "cfg": 1.0,
+      "sampler_name": "dpmpp_2m",
+      "scheduler": "sgm_uniform",
+      "flux_guidance": 2.0,
+      "resolution": [896, 1152],
+      "lora_realism": {
+        "name": null,
+        "strength": 0.0
+      }
+    }
+  }
+}
